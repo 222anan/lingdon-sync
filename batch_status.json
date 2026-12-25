@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 01:41:59",
+ "updated_at": "2026-12-26 01:42:04",
  "running": true,
  "current_title": "",
  "step_index": 0,
@@ -7,14 +7,14 @@
  "step_name": "",
  "queue_len": 185,
  "eta": 2720,
- "done": 149,
+ "done": 150,
  "ok": 131,
- "failed": 9,
+ "failed": 10,
  "filtered": 9,
  "total_tasks": 3,
  "current_task": 3,
  "today_ok": 92,
- "elapsed": 8466,
+ "elapsed": 8472,
  "last_elapsed": 9444,
  "logs": []
 }
